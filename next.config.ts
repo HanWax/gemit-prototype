@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Keep the prototype chrome-free when demoing.
+  devIndicators: false,
 };
 
 export default nextConfig;
